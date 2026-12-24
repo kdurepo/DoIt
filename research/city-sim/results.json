@@ -1,0 +1,39 @@
+{
+ "plan15":{"hops":10,"relays":91,"latencySec":10.8,"msgsPerHour":2675},
+ "backbone":[
+  {"name":"normal plan relays","relaysAliveAvg":96,"deliver":66.5,"ack":50.9,"sosDeliver":68.0,"famDeliver":75.0,"repDeliver":49.0,"hops":7.90,"tx":18.83,"latMean":15.4,"latP95":51.7,"paritySaved":579,"frameLoss":31.3},
+  {"name":"disaster 30% relays dead","relaysAliveAvg":67,"deliver":32.5,"ack":17.0,"sosDeliver":36.9,"famDeliver":37.2,"repDeliver":15.4,"hops":6.77,"tx":17.97,"latMean":12.2,"latP95":39.7,"paritySaved":339,"frameLoss":61.3},
+  {"name":"disaster 60% relays dead","relaysAliveAvg":38,"deliver":22.9,"ack":12.2,"sosDeliver":26.6,"famDeliver":24.4,"repDeliver":11.5,"hops":5.14,"tx":15.79,"latMean":10.7,"latP95":34.7,"paritySaved":218,"frameLoss":72.4},
+  {"name":"sparse half relays","relaysAliveAvg":51,"deliver":64.3,"ack":46.4,"sosDeliver":67.1,"famDeliver":68.7,"repDeliver":50.4,"hops":7.23,"tx":18.18,"latMean":14.7,"latP95":50.7,"paritySaved":539,"frameLoss":33.2},
+  {"name":"dense 2x relays","relaysAliveAvg":202,"deliver":72.0,"ack":54.7,"sosDeliver":73.3,"famDeliver":78.2,"repDeliver":59.2,"hops":8.45,"tx":19.31,"latMean":15.1,"latP95":51.0,"paritySaved":533,"frameLoss":25.2},
+  {"name":"disaster30 dense2x","relaysAliveAvg":139,"deliver":50.5,"ack":30.4,"sosDeliver":55.0,"famDeliver":54.8,"repDeliver":32.2,"hops":9.18,"tx":21.40,"latMean":12.7,"latP95":43.7,"paritySaved":458,"frameLoss":45.2},
+  {"name":"normal interference 0dB","relaysAliveAvg":95,"deliver":98.5,"ack":97.1,"sosDeliver":98.1,"famDeliver":99.2,"repDeliver":98.2,"hops":6.61,"tx":13.67,"latMean":18.4,"latP95":64.1,"paritySaved":105,"frameLoss":1.9},
+  {"name":"normal interference 6dB","relaysAliveAvg":96,"deliver":89.8,"ack":82.6,"sosDeliver":90.1,"famDeliver":93.2,"repDeliver":83.7,"hops":6.79,"tx":14.99,"latMean":14.9,"latP95":50.3,"paritySaved":268,"frameLoss":9.7}
+ ],
+ "sosSession":[
+  {"name":"normal","deliveredPct":95.6,"ackedPct":87.5,"avgSends":2.15},
+  {"name":"disaster30","deliveredPct":77.8,"ackedPct":49.8,"avgSends":3.64},
+  {"name":"disaster60","deliveredPct":60.4,"ackedPct":32.9,"avgSends":4.07}
+ ],
+ "budget":{"bulkAdmitted":19,"sosAdmitted":20,"familyAdmitted":0},
+ "ble":[
+  {"citizens":300,"bridgeFrac":0.0,"ttl":7,"minutes":30,"reachedPct":0.0,"exchanges":108},
+  {"citizens":300,"bridgeFrac":0.0,"ttl":15,"minutes":30,"reachedPct":0.0,"exchanges":147},
+  {"citizens":300,"bridgeFrac":0.2,"ttl":7,"minutes":30,"reachedPct":53.0,"exchanges":120},
+  {"citizens":300,"bridgeFrac":0.2,"ttl":7,"minutes":120,"reachedPct":99.0,"exchanges":5165},
+  {"citizens":1000,"bridgeFrac":0.2,"ttl":7,"minutes":30,"reachedPct":95.5,"exchanges":1239},
+  {"citizens":1000,"bridgeFrac":0.0,"ttl":15,"minutes":120,"reachedPct":0.0,"exchanges":32130}
+ ],
+ "chirp":[
+  {"snr":-25,"successPct":5.0,"marginDb":0.7},
+  {"snr":-20,"successPct":13.7,"marginDb":0.8},
+  {"snr":-15,"successPct":74.0,"marginDb":1.9},
+  {"snr":-12,"successPct":98.3,"marginDb":4.5},
+  {"snr":-10,"successPct":100.0,"marginDb":6.3},
+  {"snr":-8,"successPct":100.0,"marginDb":8.3},
+  {"snr":-5,"successPct":100.0,"marginDb":11.4},
+  {"snr":0,"successPct":100.0,"marginDb":16.3}
+ ],
+ "chirpCfo":{"successPct":90.5,"marginDb":6.7},
+ "note":"simulation under stated assumptions; not real-radio measurement"
+}

@@ -1,0 +1,9 @@
+BodyParts3D, (c) The Database Center for Life Science (DBCLS),
+licensed under CC Attribution 4.0 International (CC BY 4.0).
+Dataset: BodyParts3D 4.0, partof_BP3D_4.0_obj_99.zip (OBJ, 99%
+polygon reduction), https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+License: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+Changes: selected parts (skin, 153 bone parts, heart atria/aorta/
+coronary, cerebral hemispheres, organs) vertex-cluster decimated
+and packed into body.bin for watch rendering. Reference anatomy of
+an adult male; educational model, not a clinical scan of the wearer.

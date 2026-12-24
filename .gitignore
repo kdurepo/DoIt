@@ -1,0 +1,10 @@
+*.jks
+*.keystore
+*.apk
+*.idsig
+*.class
+classes/
+dex/
+build/
+local.properties
+__pycache__/
